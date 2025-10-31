@@ -6,6 +6,11 @@ import ApplySec from '../Components/ApplySection'
 import LearningCenterSec from '../Components/LearningCenter'
 import NewsSection from './../Components/NewsSection';
 import InternationalSection from './../Components/InternationalSection';
+import Wecare from '../Components/Wecare';
+import FinanceSection from './../Components/AwardsSection';
+import AwardsSection from './../Components/AwardsSection'
+import Footer from '../Components/Footer';
+
 
 const Home = () => {
     return ( 
@@ -17,6 +22,10 @@ const Home = () => {
 <LearningCenterSec/>
 <NewsSection/>
 <InternationalSection/>
+<FinanceSection/>
+<AwardsSection/>
+<Wecare/>
+<Footer/>
 
         </>
      );

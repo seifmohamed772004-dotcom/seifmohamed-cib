@@ -1,0 +1,30 @@
+.Icon-cont{
+    display: flex;
+    flex-direction: column;
+}
+
+.FinanceSec{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 48px;
+    padding-top: 128px;
+}
+
+
+.IconsSec{
+    display: flex;
+    flex-direction: row;
+    gap: 48px;
+}
+
+.headertxt{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 24px;
+    gap: 16px ;
+    padding: 0;
+}
