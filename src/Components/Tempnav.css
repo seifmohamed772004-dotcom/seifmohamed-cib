@@ -1,0 +1,11 @@
+.tempnavholding{width: 100%;
+display: flex;
+align-items: center;
+justify-content: flex-start;
+gap: 1.5rem;
+color: #333;
+font-size: 16px;
+font-family: sans-serif;
+font-weight: 600;
+padding: 80px 124px;
+box-sizing: border-box;}

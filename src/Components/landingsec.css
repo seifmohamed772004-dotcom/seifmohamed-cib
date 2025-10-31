@@ -1,0 +1,25 @@
+.landingsecmain{width: 100%;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+background-image: url(../Assets/LandingsecBG.png);
+background-position: center;
+background-repeat: no-repeat;
+padding: 124px;
+box-sizing: border-box;
+height: 800px;
+background-size: cover;
+gap: 4rem;}
+
+.landingsectitle{color: #fefefe;
+font-size: 96px;
+font-family: sans-serif;
+font-weight: 700;}
+
+
+.landingsecdesc{color: #fefefe;
+font-size: 24px;
+font-family: sans-serif;
+font-weight: 400;}
+

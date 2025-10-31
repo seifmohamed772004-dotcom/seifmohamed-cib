@@ -1,0 +1,20 @@
+.LandingSecButton{padding: 16px 24px;
+box-sizing: border-box;
+color: white;
+background-color:#032D62;
+font-weight: 700;
+font-size: 16px;
+border: none;
+font-family: sans-serif;
+border-radius: 6px;
+transition: 0.1s ease-in;}
+
+.LandingSecButton:hover{padding: 16px 24px;
+box-sizing: border-box;
+color: white;
+background-color:#032e62a1;
+font-weight: 700;
+font-size: 16px;
+border: none;
+font-family: sans-serif;
+border-radius: 6px;}

@@ -1,5 +1,6 @@
 import React, { Component } from 'react';
 import './nav.css'
+import './General.css'
 import logo from '../Assets/CIB Logo.png'
 import Title from './navtitle'
 const Nav = () => {
